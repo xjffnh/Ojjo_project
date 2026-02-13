@@ -1,0 +1,64 @@
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label{
+    font-size: 15px;
+    color: #000;
+}
+
+.selectWrapper{
+    position: relative;
+    width: 100%;
+}
+
+.selectWrapper select{
+    width: 100%;
+    padding: 10px 42px 10px 12px;
+    font-size: 14px;
+
+    border-radius: 8px;
+    border: 1px #333 solid;
+
+    appearance: none;
+}
+
+.withAction{
+    padding-right: 42px;
+}
+
+.addBtn{
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+
+    width: 26px;
+    height: 26px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: transparent;
+    color: #000;
+
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.15 ease;
+}
+
+.addBtn:hover{
+    background-color: #fff;
+    color: rgb(115, 115, 115);
+}
+
+.selectWrapper select:focus {
+    outline: none;
+    border-color: #ff0000;
+}

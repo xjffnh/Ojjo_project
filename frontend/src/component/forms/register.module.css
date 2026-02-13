@@ -1,0 +1,9 @@
+.Rform{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 540px;
+    height: 800px;
+    margin: auto;
+    padding-top: 150px;
+}

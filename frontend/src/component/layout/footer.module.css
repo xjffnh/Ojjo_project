@@ -1,0 +1,69 @@
+.footerContent{
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    justify-content: center;
+    gap: 30px;
+    padding: 80px 0;
+}
+
+.footerContent h1 {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footerContent p {
+    font-size: 14px;
+    font-weight: 200;
+    line-height: 1.4;
+}
+
+.footerContent h1::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #333;
+    margin-top: 10px;
+}
+
+.firstColumn{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.firstColumn li{
+    font-size: 14px;
+    font-weight: 100;
+    padding-bottom: 15px;
+    line-height: 1.4;
+}
+
+.bankCards{
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.phoneNumber {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-bottom: 15px;
+    gap: 20px;
+    
+}
+
+.phoneNumber p{
+    margin: 0;
+}
+
+.socialMedia{
+    display: flex;
+    justify-content: space-between;
+}

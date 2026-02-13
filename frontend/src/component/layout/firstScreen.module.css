@@ -1,0 +1,47 @@
+.firstScreen {
+    width: 100%;
+    max-width: 1800px;
+    margin: auto;
+    background-image: url('../../assets/first/bgc.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.buttonContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;   
+    padding-bottom: 80px;
+}
+
+.buttonContainer h1{
+    font-family: 'Noto', sans-serif;
+    font-size: 36px;
+    color: #FFFFFF;
+    margin-bottom: 50px;
+}
+
+.buttonContainer button{
+    font-family: 'Akshar', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    color: #FFFFFF;
+    background-color: #333;
+    padding: 15px 30px;
+}
+
+.brandContainer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    border-top:1px solid #FFFFFF;
+    padding: 30px 0;
+}
+
+.brandContainer img:not(:first-child) {
+    border-left: 1px solid #FFFFFF; 
+    padding-left: 15px; 
+}

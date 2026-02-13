@@ -1,0 +1,22 @@
+.inputError{
+    border: 1px red solid;
+}
+
+.actions{
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.bnt{
+    padding: 8px 20px;
+    border: 1px #333 solid;
+    border-radius: 6px;
+    color: #fff;
+    background-color: #333;
+}
+
+.bnt:hover{
+    color: #333;
+    background-color: #fff;
+}

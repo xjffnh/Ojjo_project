@@ -1,0 +1,77 @@
+.subContainer{
+    background-image: url('../../assets/ourSalons/ourSalons_bcg.svg');
+    background-size: cover;
+    background-position: center;
+
+    min-height: 500px;
+    width: 100%;
+    max-width: 1800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.subContainer p{
+    color: #fff;
+    font-size: 21px;
+    margin-top: 40px;
+}
+
+.subContainer h1 {
+    color: #fff;
+    font-size: 30px;
+}
+
+.subContent{
+    margin: 60px auto 125px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;    
+}
+
+.subList ul{
+    list-style: url('../assets/sub_icon.svg');
+}
+
+.subList li{
+    color: #fff;
+    text-align: left;
+    padding: 7.5px 20px;
+    font-size: 18px;
+}
+
+.subForm{
+    border: 1px solid #fff;
+    padding: 15px;
+
+}
+
+.subForm input{
+    padding: 15px;
+    margin-right: 15px;
+}
+
+.subForm button{
+    padding: 15px 35px;
+    background:#333 ;
+    color: #fff;
+    border: none;
+    text-transform: uppercase;
+    font-style: italic;        
+}
+
+.subForm button:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.inputForm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    padding: 20px 22px;
+}

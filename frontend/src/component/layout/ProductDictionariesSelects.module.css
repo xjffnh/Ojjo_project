@@ -1,0 +1,40 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px; /* 20px по вертикали, 30px по горизонтали */
+    margin-top: 20px;
+}
+
+.grid > div {
+    display: flex;
+    flex-direction: column;
+}
+
+select {
+    padding: 10px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+select:hover {
+    border-color: #333;
+}
+
+select:focus {
+    border-color: #fff;
+    box-shadow: 0 0 0 2px rgba(48, 48, 48, 0.2);
+}
+
+select.error {
+    border-color: #e74c3c;
+    background-color: #fdecea;
+}
+
+option {
+    padding: 8px;
+}

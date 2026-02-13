@@ -1,0 +1,121 @@
+.wrapper{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+}
+
+.card{
+  width: 560px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.avatarWrapper{
+  margin-bottom: 16px;
+}
+
+.avatar{
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatarFallback{
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  font-size: 32px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.name{
+  margin: 12px 0 4px;
+  font-size: 20px;
+}
+
+.email{
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.logout{
+  width: 100%;
+  padding: 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.logout:hover{
+  background: #dc2626;
+}
+
+.ordersBlock {
+  text-align: left;
+  margin: 18px 0 24px;
+  border-top: 1px solid #eceff1;
+  padding-top: 16px;
+}
+
+.ordersTitle {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.ordersHint {
+  margin: 0;
+  color: #6b7280;
+}
+
+.ordersList {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.orderItem {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.orderItem p {
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.orderRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.orderOpen {
+  border: 1px solid #333;
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px 10px;
+}

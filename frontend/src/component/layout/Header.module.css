@@ -1,0 +1,100 @@
+header{
+    width: 100%;
+    max-width: 1800px;
+    margin: auto
+}
+
+.topLine{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background-color: #333;
+}
+
+.topLine ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+.topLine li{
+    display: inline-flex;
+    margin-right: 40px;
+    color: #FFFFFF;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    transition: opacity 500ms ease;
+}
+
+.navElement:hover{
+    opacity: 0.5;
+}
+
+.authSlot {
+    width: 270px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profileWrapper{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.authLink {
+    transition: opacity 0.3s ease;
+}
+
+.authLink:hover {
+    opacity: 0.5;
+}
+
+.profileLink{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: opacity 0.3s ease;
+}
+
+.profileLink img{
+    height: 14px;
+    width: 14px;
+}
+
+.profileLink:hover{
+    opacity: 0.5;
+}
+
+.likeLink{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: opacity 0.3s ease;
+}
+
+.likeLink img{
+    height: 18px;
+    width: 18px;
+}
+
+.likeLink:hover{
+    opacity: 0.5;
+}
+
+.logo{
+    justify-self: center;
+    margin: 0;
+    border: none;
+    cursor: pointer;
+}
+
+.search span{
+    margin-right: 10px;
+}
+
+.search:hover{
+    opacity: 0.5;
+}

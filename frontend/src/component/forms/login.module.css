@@ -1,0 +1,102 @@
+.form {
+  width: 540px;
+  height: 500px;
+  margin: auto;
+  padding-top: 150px;
+}
+
+.inputContainer{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+} 
+
+.log{
+  margin-top: 20px;
+  width: 540px;
+  height: 40px;
+  color: #fff;
+  background-color: #333;
+  border-radius: 10px;
+  font-family: 'Gilroy' sans-serif;
+  font-size: 16px;
+}
+
+.log:hover{
+  background-color: #4a4a4a;
+}
+
+.createAkk {
+  display: flex;
+  gap: 3px;
+}
+
+.NoAkk{
+  font-size: 14px;
+  color: #000;
+}
+
+.create{
+  font-size: 14px;
+  color: #000;
+}
+
+.create:hover{
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.inputError {
+  border: 1px solid #e54848;
+}
+
+.errorText {
+  margin: 0;
+  font-size: 12px;
+  color: #e54848;
+}
+
+.passwordWrapper{
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordWrapper input{
+  flex: 1;
+  padding-right: 2.5rem;
+}
+
+.tooglePassword{
+  position: absolute;
+  right: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.2rem;
+}
+
+.tooglePassword img{
+  width: 24px;
+  height: 24px;
+  opacity: 0.8;
+  transition: all 500ms ease;
+}
+
+.tooglePassword img:hover{
+  opacity: 0.6;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.remember input{
+  width: 20px;
+
+}

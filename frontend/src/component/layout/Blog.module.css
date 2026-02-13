@@ -1,0 +1,59 @@
+.blogContent{
+    max-width: 1200px;
+    margin: 120px auto auto auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.blogContent p{
+    font-size: 21px;
+    margin: 0;
+}
+
+.blogContent h1{
+    font-size: 30px;
+    margin: 15px 0 60px 0;
+}
+
+.blogItems{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 60px; 
+}
+
+.card{
+    position: relative;
+    height: 370px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 6px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.title{
+    margin: auto auto 30px auto;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 0 20px;
+    line-height: 1.4;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.blogContent button{
+    padding: 15px 35px;
+    background:#333 ;
+    color: #fff;
+    border: none;
+    text-transform: uppercase;
+    font-style: italic;
+}

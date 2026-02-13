@@ -1,0 +1,216 @@
+.navigation{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.navigation p{
+  color: #979797;
+  font-size: 16px;
+  cursor: pointer;
+}
+.navigation p:hover{
+  color: #b5b4b4;
+}
+
+.productContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 80px auto;
+  align-items: start; 
+}
+
+.gallery,
+.descriptionContainer,
+.gallery *,
+.descriptionContainer * {
+  box-sizing: border-box;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  flex-direction: column;
+  height: 540px;
+  width: 100%;
+}
+
+.mainPhoto {
+  height: 430px; 
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0; 
+}
+
+.mainPhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.secondaryPhoto {
+  display: flex;
+  gap: 12px;
+  height: 90px; /* Фиксированная высота для маленьких картинок */
+  flex-shrink: 0; /* Не сжимается */
+  margin-top: 20px; /* Отступ вместо gap в .gallery */
+}
+
+.secondaryPhoto img {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.secondaryPhoto img:hover {
+  opacity: 1;
+}
+
+/* Description */
+.descriptionContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid #979797;
+  height: 540px; /* Такая же высота как у галереи */
+  position: relative; /* Для позиционирования градиента */
+}
+
+.descriptionContent {
+  position: relative;
+  flex: 1; /* Занимает всё доступное пространство */
+  overflow: hidden;
+  margin-bottom: 24px; /* Отступ до actionsArea */
+  
+}
+.descriptionContent p {
+  font-family: 'Gilroy' sans-serif;
+  font-size: 16px;
+  text-align: justify;
+}
+
+/* Другие стили для description остаются без изменений */
+.name {
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  display: flex;
+  gap: 20px;
+  color: #979797;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+
+.description {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+  max-height: none; /* Убираем фиксированную высоту */
+}
+
+/* Actions */
+.actionsArea {
+  margin-top: auto; /* Прижимаем к низу */
+  position: relative;
+  z-index: 3;
+  padding-top: 20px; /* Отступ от градиента */
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.buy {
+  background: #333;
+  color: #fff;
+  padding: 12px 24px;
+  border: 1px #333 solid;
+  cursor: pointer;
+  width: 100%;
+  font-family: 'Gilroy' sans-serif;
+  font-size: 16px;
+}
+
+.buy:hover {
+  background: #6e6e6e;
+  color: #fff;
+}
+
+.basket {
+  border: 1px solid #333;
+  background: transparent;
+  padding: 12px 24px;
+  cursor: pointer;
+  width: 100%;
+  font-family: 'Gilroy' sans-serif;
+  font-size: 16px;
+}
+
+.basket:hover {
+  background: #c9c9c9;
+  color: #333;
+}
+
+.basket:active {
+  transform: scale(0.99);
+}
+
+/* Gradient */
+.gradientOverlay {
+  position: absolute;
+  bottom: 140px; /* Располагаем над actionsArea */
+  left: 0;
+  right: 0;
+  height: 80px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.gradient {
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255, 255, 255, 0.8) 50%,
+    rgba(255, 255, 255, 1) 100%
+  );
+}
+
+.readMoreBtn {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: auto;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  z-index: 2;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+}
+
+.readMoreBtn:hover {
+  background: #f5f5f5;
+  border-color: #bbb;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}

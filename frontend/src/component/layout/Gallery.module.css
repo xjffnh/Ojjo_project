@@ -1,0 +1,41 @@
+.galleryContent{
+    max-width: 1200px;
+    margin: 120px auto 150px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.galleryContent p{
+    font-size: 21px;
+    margin: 0;
+}
+
+.galleryContent h1{
+    font-size: 30px;
+    margin: 15px 0 60px 0;
+}
+
+.galleryItems{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 300px;
+    gap: 0;
+    width: 100%;
+}
+
+.card{
+   background-size: cover;
+   background-position: center;
+   position: relative;
+}
+
+.card1 {
+    grid-column: span 2;
+}
+
+.card6 {
+    grid-column: span 2;
+}
+

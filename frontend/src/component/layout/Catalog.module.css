@@ -1,0 +1,132 @@
+﻿.addNew {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.addNew button {
+  padding: 10px 20px;
+  font-family: "Gilroy", sans-serif;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-style: italic;
+  background-color: #333;
+  color: #fff;
+  border: 1px #333 solid;
+}
+
+.addNew button:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.filtersTop {
+  max-width: 1700px;
+  margin: 44px auto 12px;
+  padding: 0 100px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(120px, 1fr));
+  gap: 26px;
+}
+
+.resetFilters {
+  margin-top: 14px;
+  border: 1px solid #c9c9c9;
+  background: #fff;
+  color: #404040;
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.resetFilters:hover {
+  border-color: #8f8f8f;
+  color: #111;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  gap: 80px;
+  justify-content: space-between;
+  align-items: start;
+  margin: 44px auto 100px;
+  padding: 0 100px;
+  max-width: 1700px;
+}
+
+.loading,
+.error {
+  display: flex;
+  justify-content: center;
+  font-family: "Gilroy", sans-serif;
+}
+
+.emptyState {
+  max-width: 1700px;
+  margin: 44px auto 100px;
+  padding: 34px;
+  border: 1px dashed #c5c5c5;
+  border-radius: 14px;
+  text-align: center;
+  color: #666;
+}
+
+.loadMoreWrapper {
+  display: flex;
+  justify-content: center;
+  margin: 95px auto 150px;
+}
+
+.loadMoreButton {
+  padding: 15px 35px;
+  border: none;
+  background: #333;
+  color: #fff;
+  font-family: "Gilroy", sans-serif;
+  font-size: 18px;
+  font-style: italic;
+}
+
+@media (max-width: 1500px) {
+  .filtersTop,
+  .catalog,
+  .emptyState {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .filters {
+    grid-template-columns: repeat(3, minmax(140px, 1fr));
+    gap: 20px;
+  }
+
+  .catalog {
+    grid-template-columns: repeat(2, 280px);
+    justify-content: center;
+    gap: 56px;
+  }
+}
+
+@media (max-width: 760px) {
+  .filtersTop {
+    margin-top: 30px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .catalog {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 38px;
+    margin-top: 30px;
+  }
+}

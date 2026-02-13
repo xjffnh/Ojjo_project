@@ -1,0 +1,307 @@
+*{
+  font-family: 'Gilroy' sans-serif;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.title span{
+    cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.textarea {
+  resize: none;
+  overflow: hidden;
+  min-height: 120px;
+  max-height: 300px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #333;
+}
+
+.full {
+  width: 100%;
+}
+
+textarea.full {
+  min-height: 120px;
+}
+
+.row3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+/* Стили для контейнера с загрузкой файла */
+.fileUploadContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+
+.fileUpload {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.choose {
+  padding: 10px 18px;
+  background: #333;
+  color: white;
+  border: 1px #333 solid;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.choose:hover  {
+  background-color: #fff;
+  color: #333;
+}
+
+.choose:active  {
+  transform: scale(0.98);
+}
+
+.fileName {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Превью изображения - размещаем рядом с кнопкой */
+.imagePreviewSide {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex: 1;
+  max-width: 200px;
+}
+
+.previewImageSmall {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.removeImageBtn {
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 4px;
+  transition: all;
+}
+
+.removeImageBtn:hover {
+  background-color: #c0392b;
+}
+
+.add {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #333;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.add:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Стили для ошибок */
+.error {
+  border-color: #e74c3c !important;
+}
+
+.errorText {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Контейнеры для полей формы */
+.formRow {
+  width: 100%;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.requiredNote {
+  font-size: 13px;
+  color: #666;
+  margin-top: -5px;
+}
+
+.requiredNote span {
+  color: #e74c3c;
+}
+
+.rowContainer {
+  width: 100%;
+}
+
+/* Добавить в конец файла */
+
+/* Стили для EditProduct */
+.currentImage {
+  margin-bottom: 20px;
+}
+
+.currentImagePreview {
+  max-width: 200px;
+  max-height: 200px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.imageNote {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.actionButtons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.saveButton {
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.saveButton:hover {
+  background-color: #218838;
+}
+
+.deleteButton {
+  height: 43px;
+  padding: 12px 24px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.deleteButton:hover {
+  background-color: #c82333;
+}
+
+.cancelButton {
+  padding: 12px 24px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.cancelButton:hover {
+  background-color: #5a6268;
+}
+
+.requiredStar {
+  color: red;
+  font-size: 18px;
+  margin-left: 2px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .row3 {
+    grid-template-columns: 1fr;
+  }
+  
+  .row2 {
+    grid-template-columns: 1fr;
+  }
+  
+  .fileUploadContainer {
+    flex-direction: column;
+  }
+  
+  .imagePreviewSide {
+    max-width: 100%;
+  }
+  
+  .previewImageSmall {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
